@@ -11,7 +11,6 @@ public class UserInput {
 
         return slot; // Return the entered value
     }
-
     public static void main(String[] args) {
 
         int userSlot = getSlot(); // Call method
